@@ -1,0 +1,2509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nextro Energy Enterprises | CNG, CBG, Hydrogen, Automation &amp; Supplies</title>
+  <meta name="description" content="Nextro Energy Enterprises — Energy, Efficiency, Excellence. CNG &amp; CBG Cascades Assembling, MRU, CDU, O&amp;M, HP Tube Laying, Orbital Welding, Electricals, Hydrogen Gas Systems, PLC/SCADA Automation &amp; Industrial Supplies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #041129;
+      --navy-900: #071a3c;
+      --navy-800: #0d2857;
+      --navy-700: #133875;
+      --teal-600: #0e5a8a;
+      --brand: #2e8b32;
+      --brand-bright: #39a33d;
+      --brand-dark: #226b25;
+      --brand-soft: #eaf6eb;
+      --ice: #eef4f0;
+      --ice-alt: #f4f8f5;
+      --slate-900: #0a1f44;
+      --slate-600: #475569;
+      --slate-400: #94a3b8;
+      --border-light: #dce6df;
+      --white: #ffffff;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 4px 16px rgba(7, 26, 60, 0.06);
+      --shadow-md: 0 12px 32px rgba(7, 26, 60, 0.12);
+      --shadow-lg: 0 24px 48px rgba(7, 26, 60, 0.18);
+      --font-display: 'Poppins', sans-serif;
+      --font-body: 'Lato', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      color: var(--slate-900);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brand);
+      margin-bottom: 12px;
+    }
+    .eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--brand); display: inline-block; }
+    .eyebrow-center { justify-content: center; }
+    .eyebrow-center::after { content: ''; width: 28px; height: 2px; background: var(--brand); display: inline-block; }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.6vw, 44px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--brand);
+    }
+    .section-title--dark { color: var(--navy-900); }
+    .section-title--white { color: var(--white); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(46, 139, 50, 0.28);
+    }
+    .btn-primary:hover {
+      background: var(--brand-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(46, 139, 50, 0.36);
+    }
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(8px);
+    }
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: var(--white);
+    }
+    .btn-sm { padding: 7px 14px; font-size: 12px; }
+    .btn-danger { background: #dc2626; color: #fff; }
+    .btn-danger:hover { background: #b91c1c; }
+    .btn-secondary { background: var(--navy-800); color: #fff; }
+    .btn-secondary:hover { background: var(--navy-700); }
+
+    /* ================= SEAMLESS WHITE HEADER ================= */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--white);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 4px 20px rgba(7, 26, 60, 0.06);
+      height: 82px;
+      display: flex;
+      align-items: center;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .brand-logo img {
+      height: 50px;
+      width: auto;
+      object-fit: contain;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+    .nav-item { position: relative; flex-shrink: 0; }
+    .nav-link {
+      color: var(--navy-900);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+    .nav-link:hover { color: var(--brand); }
+    .nav-dropdown {
+      position: absolute;
+      top: 100%; left: 0;
+      width: 520px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.22s ease;
+      border: 1px solid var(--border-light);
+    }
+    .nav-item:hover .nav-dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+    .nav-dropdown a {
+      padding: 8px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .nav-dropdown a:hover { background: var(--brand-soft); color: var(--brand); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .badge-cbg {
+      border: 1.5px solid var(--brand);
+      color: var(--brand);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .badge-cbg:hover { background: var(--brand); color: var(--white); }
+
+    .mobile-toggle {
+      display: none;
+      background: var(--ice);
+      border: 1px solid var(--border-light);
+      color: var(--navy-900);
+      width: 42px; height: 42px;
+      border-radius: 10px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    /* ================= HERO + TAB SWITCHER ================= */
+    .hero-section {
+      position: relative;
+      margin-top: 82px;
+      min-height: 620px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--navy-900);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('./hero_cng_station_1798689371084.jpg');
+      background-size: cover;
+      background-position: center;
+      transition: background-image 0.4s ease;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, rgba(7, 26, 60, 0.92) 0%, rgba(7, 26, 60, 0.74) 48%, rgba(7, 26, 60, 0.36) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 68px 0 54px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.28fr 0.72fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-highlight-card {
+      background: rgba(7, 26, 60, 0.72);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(110, 231, 119, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: 0 20px 44px rgba(4, 17, 41, 0.45);
+      color: var(--white);
+    }
+    .hero-highlight-head {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6ee777;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-highlight-head::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #54c959;
+      display: inline-block;
+    }
+    .hero-stat-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .hero-stat-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 14px 12px;
+    }
+    .hero-stat-box strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 20px;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    .hero-stat-box strong span { color: #54c959; }
+    .hero-stat-box small { font-size: 11.5px; color: #cbd5e1; }
+    .hero-highlight-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 12.5px;
+      color: #dbe7f3;
+    }
+    .hero-highlight-footer a {
+      color: #6ee777;
+      font-family: var(--font-display);
+      font-weight: 600;
+    }
+    .hero-kicker {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #6ee777;
+      background: rgba(46, 139, 50, 0.22);
+      border: 1px solid rgba(110, 231, 119, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 50px);
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--white);
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+    }
+    .hero-title span { color: #54c959; }
+    .hero-desc { font-size: 16.5px; color: #dbe7f3; max-width: 620px; margin-bottom: 26px; }
+    .hero-cta-group { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+    .hero-clients-strip {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      font-size: 13px; color: #cbd5e1;
+    }
+    .hero-client-chip {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      padding: 4px 11px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .hero-tabs-bar {
+      position: relative;
+      z-index: 3;
+      background: rgba(7, 26, 60, 0.94);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hero-tabs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .hero-tab-btn {
+      background: transparent;
+      border: none;
+      border-top: 3px solid transparent;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 18px 20px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--slate-400);
+      transition: all 0.2s ease;
+    }
+    .hero-tab-btn:last-child { border-right: none; }
+    .hero-tab-btn:hover { background: rgba(255, 255, 255, 0.05); color: var(--white); }
+    .hero-tab-btn.active { border-top-color: var(--brand-bright); background: rgba(46, 139, 50, 0.14); color: var(--white); }
+    .hero-tab-num {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #54c959;
+      margin-bottom: 4px;
+    }
+    .hero-tab-label { display: block; font-family: var(--font-display); font-size: 14px; font-weight: 600; }
+
+    /* ================= BRAND STATEMENT ================= */
+    .statement-band { padding: 64px 0 36px; text-align: center; background: var(--white); }
+    .statement-title {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 4vw, 48px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--navy-900);
+      margin-bottom: 10px;
+    }
+    .statement-title span { color: var(--brand); }
+    .statement-sub { font-size: 17px; color: var(--slate-600); max-width: 700px; margin: 0 auto; }
+
+    /* ================= SERVICES SHOWCASE GRID ================= */
+    .services-section { padding: 40px 0 88px; background: var(--white); }
+    .services-header { text-align: center; margin-bottom: 42px; }
+    .services-featured-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+    .services-grid-secondary {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .service-card-wide { grid-column: span 2; }
+    .service-card {
+      border: 1px solid rgba(46, 139, 50, 0.3);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--brand); }
+    .service-card-stage {
+      background: var(--white);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      min-height: 185px;
+      border-bottom: 1px solid #e6eee8;
+      overflow: hidden;
+    }
+    .service-card--featured .service-card-stage { min-height: 220px; }
+    .service-custom-img {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .stage-badge {
+      position: absolute;
+      top: 14px; left: 14px;
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy-900);
+      background: var(--ice);
+      padding: 4px 10px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+    .service-card-body {
+      background: var(--ice);
+      padding: 20px 22px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .service-client-tag {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--teal-600);
+      margin-bottom: 6px;
+    }
+    .service-card-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .service-card--featured .service-card-title { font-size: 22px; }
+    .service-card-desc { font-size: 14px; color: var(--slate-600); line-height: 1.5; }
+    .service-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+      border-top: 1px solid rgba(7, 26, 60, 0.08);
+    }
+    .service-scope-pill { font-size: 12px; font-weight: 700; color: var(--brand-dark); }
+    .circle-arrow-btn {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: var(--white);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.2s ease, transform 0.2s ease;
+      flex-shrink: 0;
+    }
+    .circle-arrow-btn:hover { background: var(--brand); transform: scale(1.08); }
+
+    /* ================= DARK STATS & CONSULTANCY BAND ================= */
+    .stats-band { background: var(--navy-900); color: var(--white); padding: 84px 0; }
+    .stats-band-header { text-align: center; margin-bottom: 48px; }
+    .stats-kicker {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: #54c959;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 56px;
+    }
+    .kpi-item { padding: 28px 18px; text-align: center; border-right: 1px solid rgba(255, 255, 255, 0.12); }
+    .kpi-item:last-child { border-right: none; }
+    .kpi-num { font-family: var(--font-display); font-size: clamp(30px, 3.2vw, 44px); font-weight: 700; line-height: 1.1; margin-bottom: 6px; }
+    .kpi-num span { color: #54c959; }
+    .kpi-label { font-size: 13px; color: var(--slate-400); }
+
+    .stats-lower-grid { display: grid; grid-template-columns: 38% 1fr; gap: 40px; align-items: center; }
+    .growth-card { background: var(--navy-800); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); padding: 28px; }
+    .growth-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+    .growth-badge { background: rgba(46, 139, 50, 0.22); color: #6ee777; font-family: var(--font-display); font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+    .bar-chart { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; height: 180px; padding-top: 24px; margin-top: 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; justify-content: flex-end; }
+    .bar-val { font-family: var(--font-display); font-size: 12px; font-weight: 700; color: #cbd5e1; }
+    .bar-fill { width: 100%; max-width: 44px; border-radius: 8px 8px 0 0; background: #2c4a7a; }
+    .bar-col.highlight .bar-fill { background: linear-gradient(180deg, #54c959 0%, var(--brand) 100%); }
+    .bar-col.highlight .bar-val { color: #6ee777; }
+    .bar-year { font-size: 11px; color: var(--slate-400); padding-bottom: 8px; }
+
+    .consultancy-grid-wrap h3 { font-family: var(--font-display); font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+    .consultancy-sub { color: var(--slate-400); font-size: 14px; margin-bottom: 28px; }
+    .consultancy-circles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .consultancy-item { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--radius-md); padding: 18px 14px; text-align: center; transition: border-color 0.2s ease, transform 0.2s ease; }
+    .consultancy-item:hover { border-color: #54c959; transform: translateY(-3px); }
+    .circle-icon-ring { width: 62px; height: 62px; margin: 0 auto 12px; border-radius: 50%; background: var(--white); border: 2.5px solid var(--brand-bright); display: flex; align-items: center; justify-content: center; color: var(--navy-900); font-size: 24px; }
+    .consultancy-item-title { font-family: var(--font-display); font-size: 13px; font-weight: 600; color: var(--white); line-height: 1.3; }
+    .consultancy-item-sub { font-size: 11px; color: #6ee777; margin-top: 4px; font-weight: 700; }
+
+    /* ================= ABOUT / VALUE PROP SPLIT ================= */
+    .about-section { padding: 88px 0; background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; }
+    .about-photo-wrap { position: relative; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 3 / 4; max-height: 580px; width: 100%; }
+    .about-photo-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .about-glass-card { position: absolute; left: 20px; right: 20px; bottom: 20px; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(12px); border-radius: var(--radius-md); padding: 18px 20px; border: 1px solid rgba(255, 255, 255, 0.6); box-shadow: var(--shadow-md); }
+    .about-glass-card strong { font-family: var(--font-display); color: var(--navy-900); font-size: 15px; display: block; margin-bottom: 4px; }
+    .about-glass-card p { font-size: 13px; color: var(--slate-600); }
+    .about-intro { font-size: 16px; color: var(--slate-600); margin: 18px 0 28px; }
+    .feature-stack { display: flex; flex-direction: column; }
+    .feature-row { display: flex; gap: 18px; padding: 20px 0; border-top: 1px solid var(--border-light); }
+    .feature-row:last-child { border-bottom: 1px solid var(--border-light); }
+    .feature-icon-box { width: 48px; height: 48px; border-radius: 12px; background: var(--brand-soft); color: var(--brand); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 20px; }
+    .feature-row h4 { font-family: var(--font-display); font-size: 17px; font-weight: 700; color: var(--navy-900); margin-bottom: 4px; }
+    .feature-row p { font-size: 14px; color: var(--slate-600); }
+
+    /* ================= 8-STEP PROCESS ================= */
+    .process-section { padding: 84px 0; background: var(--ice-alt); }
+    .process-header { text-align: center; margin-bottom: 48px; }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .process-card { position: relative; border-radius: var(--radius-md); padding: 24px 22px 34px; color: var(--white); overflow: hidden; min-height: 205px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); }
+    .process-card--green { background: linear-gradient(135deg, #359b39 0%, #226b25 100%); }
+    .process-card--navy-1 { background: linear-gradient(135deg, #134a7c 0%, #0e3861 100%); }
+    .process-card--navy-2 { background: linear-gradient(135deg, #0f3d68 0%, #0b2d4f 100%); }
+    .process-card--navy-3 { background: linear-gradient(135deg, #0b2d4f 0%, #08203b 100%); }
+    .process-card--navy-4 { background: linear-gradient(135deg, #08203b 0%, #071a3c 100%); }
+    .process-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+    .process-icon-sq { width: 40px; height: 40px; border-radius: 10px; background: rgba(255, 255, 255, 0.16); display: flex; align-items: center; justify-content: center; }
+    .process-step-pill { font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; background: rgba(255, 255, 255, 0.18); padding: 4px 10px; border-radius: 999px; }
+    .process-card h4 { font-family: var(--font-display); font-size: 17px; font-weight: 700; margin-bottom: 6px; position: relative; z-index: 1; }
+    .process-card p { font-size: 13px; color: rgba(255, 255, 255, 0.88); position: relative; z-index: 1; }
+    .process-watermark { position: absolute; right: 14px; bottom: -10px; font-family: var(--font-display); font-size: 68px; font-weight: 800; line-height: 1; color: rgba(255, 255, 255, 0.12); pointer-events: none; }
+
+    /* ================= DARK PHOTO CTA BANNER ================= */
+    .cta-banner {
+      position: relative;
+      padding: 84px 0;
+      background-image: url('./cta_biogas_dusk_1798689371355.jpg');
+      background-size: cover;
+      background-position: center;
+      color: var(--white);
+      overflow: hidden;
+    }
+    .cta-banner::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7, 26, 60, 0.92) 0%, rgba(7, 26, 60, 0.72) 100%); }
+    .cta-banner-inner { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .cta-banner h2 { font-family: var(--font-display); font-size: clamp(26px, 3.2vw, 38px); font-weight: 700; color: #54c959; max-width: 720px; line-height: 1.2; margin-bottom: 10px; }
+    .cta-banner p { color: #e2e8f0; font-size: 16px; }
+
+    /* ================= TRUSTED CLIENTS MARQUEE ================= */
+    .clients-section { padding: 68px 0; background: var(--white); overflow: hidden; }
+    .clients-header { text-align: center; margin-bottom: 36px; }
+    .marquee-track-wrap { display: flex; flex-direction: column; gap: 16px; mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); }
+    .marquee-track { display: flex; gap: 18px; width: max-content; animation: scrollLeft 28s linear infinite; }
+    .marquee-track--reverse { animation: scrollRight 30s linear infinite; }
+    .marquee-track:hover { animation-play-state: paused; }
+    .client-pill { padding: 14px 26px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--ice-alt); font-family: var(--font-display); font-size: 15px; font-weight: 700; color: var(--navy-900); white-space: nowrap; display: flex; align-items: center; gap: 10px; }
+    .client-pill span { width: 8px; height: 8px; border-radius: 50%; background: var(--brand); display: inline-block; }
+    @keyframes scrollLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes scrollRight { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
+
+    /* ================= ACTIVE PROJECTS & CUSTOM GALLERY ================= */
+    .cases-section { padding: 76px 0; background: var(--ice-alt); }
+    .cases-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 36px; flex-wrap: wrap; }
+    .cases-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .case-card { background: var(--white); border: 1px solid var(--border-light); border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .case-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .case-img-wrap { position: relative; height: 200px; overflow: hidden; }
+    .case-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .case-pill { position: absolute; top: 14px; left: 14px; background: var(--brand); color: var(--white); font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 12px; border-radius: 999px; }
+    .case-body { padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .case-cat { font-family: var(--font-display); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal-600); }
+    .case-title { font-family: var(--font-display); font-size: 18px; font-weight: 700; font-style: italic; color: var(--navy-900); line-height: 1.3; }
+    .case-meta { font-size: 13px; color: var(--slate-600); display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+    .case-meta strong { color: var(--navy-900); }
+
+    .gallery-strip { margin-top: 42px; display: none; }
+    .gallery-strip.has-items { display: block; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; margin-top: 18px; }
+    .gallery-card { background: var(--white); border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-light); box-shadow: var(--shadow-sm); }
+    .gallery-card img { width: 100%; height: 170px; object-fit: cover; }
+    .gallery-card p { padding: 10px 14px; font-size: 13px; font-weight: 700; color: var(--navy-900); }
+
+    /* ================= CONTACT SPLIT SECTION ================= */
+    .contact-section { padding: 88px 0; background: var(--white); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: start; }
+    .contact-info-list { margin-top: 28px; display: flex; flex-direction: column; }
+    .contact-info-item { padding: 16px 0; border-top: 1px solid var(--border-light); display: flex; gap: 16px; align-items: flex-start; }
+    .contact-info-item:last-child { border-bottom: 1px solid var(--border-light); }
+    .contact-icon { color: var(--brand); flex-shrink: 0; margin-top: 2px; font-size: 18px; }
+    .contact-info-item h5 { font-family: var(--font-display); font-size: 14px; font-weight: 700; color: var(--navy-900); margin-bottom: 2px; }
+    .contact-info-item p { font-size: 14px; color: var(--slate-600); }
+
+    .contact-form-card { background: var(--white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-md); }
+    .contact-form-card h3 { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: var(--navy-900); margin-bottom: 4px; }
+    .contact-form-card > p { font-size: 14px; color: var(--slate-600); margin-bottom: 22px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-full { grid-column: 1 / -1; }
+    .form-group label { display: block; font-size: 12px; font-weight: 700; color: var(--navy-900); margin-bottom: 6px; }
+    .form-control { width: 100%; padding: 11px 14px; border: 1px solid #cbd5e1; border-radius: var(--radius-sm); font-size: 14px; color: var(--navy-900); background: var(--white); transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .form-control:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(46, 139, 50, 0.16); }
+    .form-submit-row { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .form-status { font-size: 13px; font-weight: 700; color: var(--brand-dark); display: none; }
+
+    /* ================= FOOTER ================= */
+    .site-footer { background: var(--navy-900); color: #cbd5e1; padding-top: 64px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.1fr; gap: 36px; padding-bottom: 48px; }
+    .footer-brand-box { border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-md); padding: 22px; background: rgba(255, 255, 255, 0.02); }
+    .footer-logo-wrap { background: var(--white); border-radius: 10px; padding: 8px 14px; display: inline-block; margin-bottom: 12px; }
+    .footer-logo-wrap img { height: 42px; width: auto; object-fit: contain; }
+    .footer-brand-box p { font-size: 13px; color: var(--slate-400); margin: 10px 0 16px; }
+    .footer-iso-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .iso-badge { border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; padding: 4px 9px; font-size: 11px; font-weight: 700; color: var(--white); }
+    .footer-col h4 { font-family: var(--font-display); font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 16px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px; }
+    .footer-links a { color: var(--slate-400); transition: color 0.15s ease; }
+    .footer-links a:hover { color: #54c959; }
+    .footer-links a::before { content: '› '; color: #54c959; font-weight: 700; }
+    .footer-contact-text { font-size: 13px; color: var(--slate-400); line-height: 1.65; }
+    .footer-contact-text strong { color: var(--white); }
+    .footer-bottom-bar { background: var(--brand); color: var(--white); padding: 14px 0; font-size: 13px; font-weight: 700; }
+    .footer-bottom-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    /* ================= SERVICE MODAL & HIDDEN COMPANY ADMIN PANEL ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(7, 26, 60, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 560px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px;
+      width: 34px; height: 34px; border-radius: 50%;
+      border: 1px solid var(--border-light); background: var(--white);
+      cursor: pointer; font-size: 18px; color: var(--navy-900);
+    }
+    .modal-card h3 { font-family: var(--font-display); font-size: 22px; color: var(--brand); margin-bottom: 8px; padding-right: 36px; }
+    .modal-client { font-size: 13px; font-weight: 700; color: var(--navy-900); background: var(--ice); padding: 8px 12px; border-radius: 8px; margin-bottom: 14px; }
+    .modal-scope-list { padding-left: 18px; margin-bottom: 22px; color: var(--slate-600); font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+
+    /* Admin Panel Dashboard (Hidden from public visitors) */
+    .admin-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 1040px;
+      width: 100%;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .admin-header {
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .admin-header h3 { font-family: var(--font-display); font-size: 19px; margin: 0; }
+    .admin-header span { font-size: 12px; color: var(--slate-400); display: block; }
+    .admin-tabs {
+      display: flex;
+      gap: 8px;
+      padding: 12px 24px;
+      background: var(--ice);
+      border-bottom: 1px solid var(--border-light);
+      flex-wrap: wrap;
+    }
+    .admin-tab-btn {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      color: var(--navy-900);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .admin-tab-btn.active { background: var(--brand); border-color: var(--brand); color: var(--white); }
+    .admin-body { padding: 24px; overflow-y: auto; flex: 1; }
+    .admin-panel-pane { display: none; }
+    .admin-panel-pane.active { display: block; }
+    .admin-split { display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; align-items: start; }
+    .admin-list { display: flex; flex-direction: column; gap: 10px; max-height: 480px; overflow-y: auto; padding-right: 4px; }
+    .admin-list-item {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      background: var(--ice-alt);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .admin-list-item strong { font-family: var(--font-display); font-size: 13.5px; color: var(--navy-900); display: block; }
+    .admin-list-item small { font-size: 12px; color: var(--slate-600); }
+    .admin-item-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .admin-form-box { border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px; background: var(--white); }
+    .admin-form-box h4 { font-family: var(--font-display); font-size: 16px; color: var(--navy-900); margin-bottom: 14px; }
+    .admin-img-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .admin-img-slot { border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 14px; background: var(--ice-alt); display: flex; flex-direction: column; gap: 10px; }
+    .admin-img-slot img { width: 100%; height: 120px; object-fit: cover; border-radius: 8px; background: #fff; }
+    .admin-toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: var(--navy-900); color: #fff; padding: 10px 20px; border-radius: 999px;
+      font-family: var(--font-display); font-size: 13px; font-weight: 600;
+      z-index: 3000; display: none; box-shadow: var(--shadow-lg); border: 1px solid var(--brand);
+    }
+
+    /* ================= FLOATING ACTIONS ================= */
+    .floating-actions { position: fixed; right: 22px; bottom: 22px; z-index: 900; display: flex; flex-direction: column; gap: 10px; }
+    .fab-btn { width: 46px; height: 46px; border-radius: 50%; border: none; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: var(--shadow-md); color: var(--white); font-size: 18px; transition: transform 0.2s ease; }
+    .fab-btn:hover { transform: translateY(-3px); }
+    .fab-top { background: var(--navy-900); border: 1px solid rgba(255, 255, 255, 0.2); }
+    .fab-wa { background: #25d366; }
+
+    /* Mobile Drawer */
+    .mobile-drawer { display: none; position: fixed; top: 82px; left: 0; right: 0; background: var(--white); border-bottom: 1px solid var(--border-light); padding: 20px 24px; z-index: 999; flex-direction: column; gap: 14px; box-shadow: var(--shadow-md); }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a { color: var(--navy-900); font-weight: 700; font-size: 15px; padding: 6px 0; }
+
+    @media (max-width: 1080px) {
+      .nav-links, .header-actions .badge-cbg { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-tabs-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-tab-btn { border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+      .services-grid-secondary { grid-template-columns: repeat(2, 1fr); }
+      .service-card-wide { grid-column: span 2; }
+      .kpi-strip { grid-template-columns: repeat(3, 1fr); }
+      .stats-lower-grid, .about-grid, .contact-grid, .admin-split { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .cases-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 720px) {
+      .services-featured-grid, .services-grid-secondary, .cases-grid, .consultancy-circles, .form-grid, .footer-grid { grid-template-columns: 1fr; }
+      .service-card-wide { grid-column: auto; }
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: 1fr; }
+      .hero-content { padding: 44px 0 36px; }
+      .hero-highlight-card { padding: 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .site-header { height: 72px; }
+      .mobile-drawer { top: 72px; }
+      .hero-section { margin-top: 72px; }
+      .brand-logo img { height: 38px; }
+      .header-actions .btn { padding: 8px 14px !important; font-size: 12.5px; }
+      .mobile-toggle { width: 38px; height: 38px; }
+      .hero-tabs-grid { grid-template-columns: 1fr 1fr; }
+      .hero-tab-btn { padding: 12px 14px; }
+      .hero-tab-label { font-size: 12.5px; }
+      .hero-stat-list { grid-template-columns: 1fr 1fr; gap: 8px; }
+    }
+
+    /* ================= IN-HOUSE MANUFACTURING & TURNKEY ================= */
+    .mfg-section { padding: 76px 0; background: var(--ice-alt); border-top: 1px solid var(--border-light); }
+    .mfg-header { text-align: center; max-width: 760px; margin: 0 auto 42px; }
+    .mfg-header p { color: var(--slate-600); font-size: 16px; margin-top: 10px; }
+    .mfg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .mfg-card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-top: 3px solid var(--brand);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .mfg-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--navy-900); }
+    .mfg-badge {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brand-dark);
+      background: var(--brand-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .mfg-card h3 { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--navy-900); margin-bottom: 6px; line-height: 1.3; }
+    .mfg-card p { font-size: 13px; color: var(--slate-600); line-height: 1.5; }
+    .mfg-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-light);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal-600);
+    }
+    .mfg-link { color: var(--brand); font-family: var(--font-display); font-size: 12px; font-weight: 700; cursor: pointer; background: none; border: none; }
+    .mfg-link:hover { text-decoration: underline; }
+    @media (max-width: 1080px) { .mfg-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .mfg-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- ================= SEAMLESS WHITE HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Nextro Energy Enterprises Home">
+        <img id="siteLogoHeader" src="./nextro-logo1.png" alt="Nextro Energy Enterprises Logo" />
+      </a>
+
+      <ul class="nav-links">
+        <li class="nav-item">
+          <a href="#services" class="nav-link">Services ▾</a>
+          <div class="nav-dropdown" id="navServicesDropdown"></div>
+        </li>
+        <li class="nav-item"><a href="#manufacturing" class="nav-link">Manufacturing</a></li>
+        <li class="nav-item"><a href="#consultancy" class="nav-link">Consultancy</a></li>
+        <li class="nav-item"><a href="#process" class="nav-link">Execution</a></li>
+        <li class="nav-item"><a href="#clients" class="nav-link">Clients</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <a href="#services" class="badge-cbg">CNG · CBG · H₂</a>
+        <a href="#contact" class="btn btn-primary" style="padding: 10px 22px;">Enquire Now</a>
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="#services" onclick="closeMobileMenu()">Services &amp; Supplies</a>
+    <a href="#manufacturing" onclick="closeMobileMenu()">In-House Manufacturing</a>
+    <a href="#consultancy" onclick="closeMobileMenu()">Consultancy Scope</a>
+    <a href="#process" onclick="closeMobileMenu()">Execution Process</a>
+    <a href="#clients" onclick="closeMobileMenu()">Our Clients</a>
+    <a href="#projects" onclick="closeMobileMenu()">Active Projects</a>
+    <a href="#contact" onclick="closeMobileMenu()">Enquire Now</a>
+  </nav>
+
+  <!-- ================= HERO + DYNAMIC TAB SWITCHER ================= -->
+  <section class="hero-section" id="top">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker" id="heroKicker">CNG · CBG · HYDROGEN · AUTOMATION · SUPPLIES</div>
+          <h1 class="hero-title" id="heroTitle">
+            Complete <span>CNG, CBG &amp; Hydrogen</span> Infrastructure Engineering
+          </h1>
+          <p class="hero-desc" id="heroDesc">
+            Nextro Energy Enterprises delivers Cascade Assembling, MRU, CDU &amp; Hydrogen Gas Systems, High-Pressure Tube Laying, Orbital Welding, PLC/SCADA Automation, Station Electricals &amp; Industrial Supplies.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary">Request Project Quote →</a>
+            <a href="#services" class="btn btn-outline-light">Explore All Services</a>
+          </div>
+          <div class="hero-clients-strip">
+            <span>Active Clients:</span>
+            <span class="hero-client-chip">IGL</span>
+            <span class="hero-client-chip">IOCL</span>
+            <span class="hero-client-chip">GAIL Gas</span>
+            <span class="hero-client-chip">Reliance Bio Energy</span>
+            <span class="hero-client-chip">Praj Industries</span>
+            <span class="hero-client-chip">Urjika</span>
+          </div>
+        </div>
+
+        <aside class="hero-highlight-card" aria-label="Nextro Engineering Highlights">
+          <div class="hero-highlight-head">Nextro Engineering At A Glance</div>
+          <div class="hero-stat-list">
+            <div class="hero-stat-box">
+              <strong>12<span>+</span></strong>
+              <small>CNG, CBG, H₂ &amp; SCADA Verticals</small>
+            </div>
+            <div class="hero-stat-box">
+              <strong>250 <span>Bar</span></strong>
+              <small>High-Pressure SS Tubing &amp; Orbital Weld</small>
+            </div>
+            <div class="hero-stat-box">
+              <strong>2021<span>+</span></strong>
+              <small>Ongoing IGL Dispensers O&amp;M</small>
+            </div>
+            <div class="hero-stat-box">
+              <strong>24<span>/</span>7</strong>
+              <small>O&amp;M, Electricals &amp; Ready Spares</small>
+            </div>
+          </div>
+          <div class="hero-highlight-footer">
+            <span>Delhi NCR &amp; Pan-India Execution</span>
+            <a href="#services">View 12 Services →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="hero-tabs-bar">
+      <div class="container">
+        <div class="hero-tabs-grid" id="heroTabsGrid" role="tablist" aria-label="Hero banner switcher"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BRAND STATEMENT ================= -->
+  <section class="statement-band">
+    <div class="container">
+      <h2 class="statement-title">Energy. Efficiency. <span>Excellence.</span></h2>
+      <p class="statement-sub">
+        Precision mechanical installation, high-pressure CNG/CBG/Hydrogen tubing, orbital welding, PLC/SCADA automation, electrical panels, and 24/7 station O&amp;M under one roof.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= DYNAMIC SERVICES SHOWCASE ================= -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="services-header">
+        <div class="eyebrow eyebrow-center">CORE CAPABILITIES</div>
+        <h2 class="section-title section-title--dark" id="servicesSectionHeading">Our 12 Specialized CNG, CBG, Hydrogen &amp; Automation Solutions</h2>
+      </div>
+
+      <div class="services-featured-grid" id="servicesFeaturedGrid"></div>
+      <div class="services-grid-secondary" id="servicesSecondaryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= IN-HOUSE MANUFACTURING & TURNKEY SOLUTIONS ================= -->
+  <section class="mfg-section" id="manufacturing">
+    <div class="container">
+      <div class="mfg-header">
+        <div class="eyebrow eyebrow-center">IN-HOUSE MANUFACTURING &amp; TURNKEY EPC</div>
+        <h2 class="section-title section-title--dark">Complete CNG &amp; CBG Equipment Built &amp; Delivered</h2>
+        <p>
+          Alongside field execution and O&amp;M, Nextro Energy Enterprises manufactures and supplies complete CNG/CBG station equipment and turnkey EPC infrastructure.
+        </p>
+      </div>
+
+      <div class="mfg-grid">
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">EQUIPMENT · 50–9600 WL</span>
+            <h3>CNG/CBG Cascades (Type I, III &amp; IV)</h3>
+            <p>In-house fabricated &amp; assembled high-pressure cascades validated for structural strength and long service life.</p>
+          </div>
+          <div class="mfg-footer">
+            <span>Type 1, 3 &amp; 4</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">EQUIPMENT · 200 BAR</span>
+            <h3>LCV Fill &amp; Decant Posts</h3>
+            <p>Single arm, dual arm &amp; auto-cut @ 200 bar posts rated up to 1,200 kg/hr with Coriolis flowmeter (±0.5%).</p>
+          </div>
+          <div class="mfg-footer">
+            <span>Single / Dual Arm</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">DISPENSING · PESO &amp; W&amp;M</span>
+            <h3>CNG/CBG Dispensers</h3>
+            <p>High-accuracy Car, Combo &amp; Bus CNG/CBG dispensers engineered for fast refueling and continuous duty.</p>
+          </div>
+          <div class="mfg-footer">
+            <span>Car · Combo · Bus</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">COMPRESSION · SKIDS</span>
+            <h3>Compressors &amp; Boosters</h3>
+            <p>Online compressors (600 / 1200 SCMH) and daughter booster compressors (250 / 450 SCMH) for stations &amp; CBG plants.</p>
+          </div>
+          <div class="mfg-footer">
+            <span>250 – 1200 SCMH</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">DOSING · 100–10,000 SCMH</span>
+            <h3>Odorization &amp; Gas Analyzers</h3>
+            <p>LP &amp; HP odorizer units plus online 8-channel &amp; portable biogas analyzers (CH₄, CO₂, O₂, H₂S).</p>
+          </div>
+          <div class="mfg-footer">
+            <span>LP/HP &amp; 8-Ch Analyzer</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">REGULATION · GC</span>
+            <h3>PRS / DCU / MRS &amp; Chromatographs</h3>
+            <p>Pressure Reduction &amp; Decompression units (250 bar → 2 bar, 0–1000 SCMH) and online biogas GC (TCD &amp; FPD).</p>
+          </div>
+          <div class="mfg-footer">
+            <span>250 bar → 2 bar</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">TURNKEY EPC</span>
+            <h3>CBG Plant EPC, HP Turnkey &amp; Grid Injection</h3>
+            <p>From feedstock to fuel, CBG Plant HP turnkey skids, CGD grid injection systems, and complete CNG/CBG stations.</p>
+          </div>
+          <div class="mfg-footer">
+            <span>Plant-to-Grid EPC</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+
+        <article class="mfg-card">
+          <div>
+            <span class="mfg-badge">CONVERSION &amp; TUBING</span>
+            <h3>LPG to CBG Conversion &amp; SS 316 Tubing</h3>
+            <p>Industrial &amp; commercial LPG-to-CBG retrofits, ready-stock 250 bar SS 316 fittings, hoses, breakaways &amp; station tubing.</p>
+          </div>
+          <div class="mfg-footer">
+            <span>250 bar WP · SS 316</span>
+            <a class="mfg-link" href="#contact">Enquire →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DARK STATS & CONSULTANCY BAND ================= -->
+  <section class="stats-band" id="consultancy">
+    <div class="container">
+      <div class="stats-band-header">
+        <div class="stats-kicker">ASSEMBLY | INSTALLATION | AUTOMATION | O&amp;M</div>
+        <h2 class="section-title section-title--white">Built on field execution. Trusted across India.</h2>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-item">
+          <div class="kpi-num"><span id="kpiServiceCount">12</span><span>+</span></div>
+          <div class="kpi-label">Specialized Verticals</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num">11<span>+</span></div>
+          <div class="kpi-label">Major CGD &amp; EPC Clients</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num">2021<span>+</span></div>
+          <div class="kpi-label">Ongoing IGL O&amp;M Since</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num">250<span> bar</span></div>
+          <div class="kpi-label">High-Pressure SS Tubing</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num">100<span>%</span></div>
+          <div class="kpi-label">Orbital Weld &amp; Safety Focus</div>
+        </div>
+      </div>
+
+      <div class="stats-lower-grid">
+        <div class="growth-card">
+          <div class="growth-card-top">
+            <span style="font-family: var(--font-display); font-size: 11px; letter-spacing: 0.14em; color: #54c959; font-weight: 700;">RISING TRUST</span>
+            <span class="growth-badge">Active Since 2021</span>
+          </div>
+          <h3 style="font-family: var(--font-display); font-size: 20px;">Projects Executed Over Years</h3>
+          <p style="font-size: 13px; color: var(--slate-400); margin-top: 4px;">
+            Steady expansion across IGL, IOCL, GAIL Gas, HPCL, BPCL, Reliance Bio Energy &amp; Praj Industries.
+          </p>
+
+          <div class="bar-chart" aria-label="Yearly project growth">
+            <div class="bar-col"><span class="bar-val">IGL O&amp;M</span><div class="bar-fill" style="height: 32%;"></div><span class="bar-year">2021</span></div>
+            <div class="bar-col"><span class="bar-val">25+</span><div class="bar-fill" style="height: 46%;"></div><span class="bar-year">2022</span></div>
+            <div class="bar-col"><span class="bar-val">45+</span><div class="bar-fill" style="height: 62%;"></div><span class="bar-year">2023</span></div>
+            <div class="bar-col"><span class="bar-val">75+</span><div class="bar-fill" style="height: 78%;"></div><span class="bar-year">2024</span></div>
+            <div class="bar-col highlight"><span class="bar-val">100+</span><div class="bar-fill" style="height: 96%;"></div><span class="bar-year">2025–26</span></div>
+          </div>
+        </div>
+
+        <div class="consultancy-grid-wrap">
+          <div class="eyebrow" style="margin-bottom: 8px; color: #54c959;">CONSULTANCY SERVICES</div>
+          <h3>Designing, Installing, Maintaining &amp; Operating</h3>
+          <p class="consultancy-sub">Specialized technical consultancy covering six critical CNG &amp; CBG station equipment verticals:</p>
+
+          <div class="consultancy-circles">
+            <div class="consultancy-item"><div class="circle-icon-ring">⛽</div><div class="consultancy-item-title">CNG &amp; CBG Dispensers</div><div class="consultancy-item-sub">Design to O&amp;M</div></div>
+            <div class="consultancy-item"><div class="circle-icon-ring">🚚</div><div class="consultancy-item-title">Mobile Refueling Units (MRU)</div><div class="consultancy-item-sub">Skid &amp; Commissioning</div></div>
+            <div class="consultancy-item"><div class="circle-icon-ring">🔋</div><div class="consultancy-item-title">CNG Type-4 Cascades</div><div class="consultancy-item-sub">Lightweight Storage</div></div>
+            <div class="consultancy-item"><div class="circle-icon-ring">🎛️</div><div class="consultancy-item-title">Priority Panels</div><div class="consultancy-item-sub">Boosters &amp; Compressors</div></div>
+            <div class="consultancy-item"><div class="circle-icon-ring">⚙️</div><div class="consultancy-item-title">Compressor Dispenser Units (CDU)</div><div class="consultancy-item-sub">Assembly &amp; Service</div></div>
+            <div class="consultancy-item"><div class="circle-icon-ring">🔌</div><div class="consultancy-item-title">LCV Fill Posts</div><div class="consultancy-item-sub">High-Flow Decanting</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT / VALUE PROPOSITION ================= -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-photo-wrap">
+        <img id="siteAboutImage" src="./about_cng_plant_1798689371596.jpg" alt="Modern CNG refueling station forecourt and cascade installation" />
+        <div class="about-glass-card">
+          <strong>Nextro Energy Enterprises — Field-Proven Execution</strong>
+          <p>Trusted by PSU City Gas Distribution networks and private bio-energy leaders across India.</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="eyebrow">POWERING POSSIBILITIES WITH PURPOSE</div>
+        <h2 class="section-title section-title--dark">Engineering Reliability at <span style="color: var(--brand);">250 Bar</span></h2>
+        <p class="about-intro">
+          Every CNG station, CBG plant, and Hydrogen gas system demands zero-compromise safety, leak-free high-pressure tubing, and rapid turnaround. Nextro Energy Enterprises delivers turnkey mechanical, electrical, automation, and O&amp;M excellence.
+        </p>
+
+        <div class="feature-stack">
+          <div class="feature-row">
+            <div class="feature-icon-box">🔧</div>
+            <div>
+              <h4>Turnkey Assembly &amp; Station Integration</h4>
+              <p>From CNG/CBG cascade assembly to MRU, CDU, and dispenser commissioning — built for immediate field readiness.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon-box">⚡</div>
+            <div>
+              <h4>Orbital Welding, Automation &amp; Electricals</h4>
+              <p>Automated SS orbital welding, PLC/HMI/SCADA &amp; IIoT automation, and FDODO/DODO/RO electrical cabling &amp; panels.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon-box">🛡️</div>
+            <div>
+              <h4>Dedicated O&amp;M Since 2021 &amp; Ready Spares</h4>
+              <p>Continuous operations, preventive maintenance for IGL &amp; CGD stations, plus ready-stock fittings, tubes &amp; dispenser/compressor spares.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 8-STEP EXECUTION PROCESS ================= -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="process-header">
+        <div class="eyebrow eyebrow-center">OUR PROCESS</div>
+        <h2 class="section-title section-title--dark">From Design to Commissioning — We Engineer the Journey.</h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card process-card--green"><div class="process-card-top"><div class="process-icon-sq">📐</div><span class="process-step-pill">STEP 01</span></div><div><h4>Consultancy &amp; Design</h4><p>Technical sizing for dispensers, MRUs, Type-4 cascades, CDUs &amp; priority panels.</p></div><span class="process-watermark">01</span></div>
+        <div class="process-card process-card--green"><div class="process-card-top"><div class="process-icon-sq">🏗️</div><span class="process-step-pill">STEP 02</span></div><div><h4>Cascade &amp; Skid Assembly</h4><p>Precision assembly of CNG/CBG cascades, MRUs, and CDU packages.</p></div><span class="process-watermark">02</span></div>
+        <div class="process-card process-card--green"><div class="process-card-top"><div class="process-icon-sq">🔩</div><span class="process-step-pill">STEP 03</span></div><div><h4>HP Tube Laying</h4><p>High-pressure mechanical installation for CNG, CBG, and Hydrogen networks.</p></div><span class="process-watermark">03</span></div>
+        <div class="process-card process-card--green"><div class="process-card-top"><div class="process-icon-sq">🔥</div><span class="process-step-pill">STEP 04</span></div><div><h4>Orbital Welding &amp; Testing</h4><p>Clean SS orbital welds with full pressure &amp; leak-integrity validation.</p></div><span class="process-watermark">04</span></div>
+        <div class="process-card process-card--navy-4"><div class="process-card-top"><div class="process-icon-sq">🔄</div><span class="process-step-pill">STEP 08</span></div><div><h4>Upgrades &amp; Spares Supply</h4><p>Capacity scaling, Type-4 retrofits, and ready-stock dispenser/compressor spares.</p></div><span class="process-watermark">08</span></div>
+        <div class="process-card process-card--navy-3"><div class="process-card-top"><div class="process-icon-sq">🛠️</div><span class="process-step-pill">STEP 07</span></div><div><h4>O&amp;M Service Contracts</h4><p>24/7 operations &amp; maintenance for dispensers, MRUs &amp; cascades.</p></div><span class="process-watermark">07</span></div>
+        <div class="process-card process-card--navy-2"><div class="process-card-top"><div class="process-icon-sq">✅</div><span class="process-step-pill">STEP 06</span></div><div><h4>Commissioning &amp; SCADA</h4><p>Safe gas-in, PLC/SCADA integration, IIoT monitoring &amp; station handover.</p></div><span class="process-watermark">06</span></div>
+        <div class="process-card process-card--navy-1"><div class="process-card-top"><div class="process-icon-sq">⚡</div><span class="process-step-pill">STEP 05</span></div><div><h4>Electrical &amp; Panel Setup</h4><p>FDODO, DODO, RO &amp; CNG cabling, earthing, and control panels.</p></div><span class="process-watermark">05</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DARK PHOTO CTA BANNER ================= -->
+  <section class="cta-banner" id="siteCtaBanner">
+    <div class="container cta-banner-inner">
+      <div>
+        <h2>We don’t just execute projects. We power India’s clean energy network.</h2>
+        <p>Partner with Nextro Energy Enterprises for CNG, CBG, Hydrogen, Automation &amp; O&amp;M solutions.</p>
+      </div>
+      <a href="#contact" class="btn btn-primary">Enquire Now →</a>
+    </div>
+  </section>
+
+  <!-- ================= TRUSTED CLIENTS MARQUEE ================= -->
+  <section class="clients-section" id="clients">
+    <div class="container clients-header">
+      <div class="eyebrow eyebrow-center">OUR TRUSTED CLIENTS</div>
+      <h2 class="section-title section-title--dark">Actively Working With India’s Leading Energy Companies</h2>
+    </div>
+
+    <div class="marquee-track-wrap">
+      <div class="marquee-track">
+        <div class="client-pill"><span></span>IGL (Indraprastha Gas Ltd.)</div>
+        <div class="client-pill"><span></span>IOCL CNG &amp; CBG</div>
+        <div class="client-pill"><span></span>GAIL Gas Ltd.</div>
+        <div class="client-pill"><span></span>HPCL</div>
+        <div class="client-pill"><span></span>BPCL</div>
+        <div class="client-pill"><span></span>Think Gas</div>
+        <div class="client-pill"><span></span>IGL (Indraprastha Gas Ltd.)</div>
+        <div class="client-pill"><span></span>IOCL CNG &amp; CBG</div>
+        <div class="client-pill"><span></span>GAIL Gas Ltd.</div>
+        <div class="client-pill"><span></span>HPCL</div>
+        <div class="client-pill"><span></span>BPCL</div>
+        <div class="client-pill"><span></span>Think Gas</div>
+      </div>
+
+      <div class="marquee-track marquee-track--reverse">
+        <div class="client-pill"><span></span>Reliance Bio Energy</div>
+        <div class="client-pill"><span></span>Praj Industries</div>
+        <div class="client-pill"><span></span>Urjika Consulting &amp; Engineering</div>
+        <div class="client-pill"><span></span>Chroma Power System India</div>
+        <div class="client-pill"><span></span>Virtuoso Technology India</div>
+        <div class="client-pill"><span></span>Reliance Bio Energy</div>
+        <div class="client-pill"><span></span>Praj Industries</div>
+        <div class="client-pill"><span></span>Urjika Consulting &amp; Engineering</div>
+        <div class="client-pill"><span></span>Chroma Power System India</div>
+        <div class="client-pill"><span></span>Virtuoso Technology India</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACTIVE CLIENT PROJECTS + GALLERY ================= -->
+  <section class="cases-section" id="projects">
+    <div class="container">
+      <div class="cases-top">
+        <div>
+          <div class="eyebrow">ACTIVE PROJECTS</div>
+          <h2 class="section-title section-title--dark">Projects on the Ground</h2>
+        </div>
+        <a href="#contact" class="btn btn-primary">Discuss Your Project →</a>
+      </div>
+
+      <div class="cases-grid">
+        <article class="case-card">
+          <div class="case-img-wrap">
+            <span class="case-pill">CASCADE ASSEMBLY</span>
+            <img id="siteProjImg1" src="./hero_cng_station_1798689371084.jpg" alt="CNG &amp; CBG Cascades Assembling" />
+          </div>
+          <div class="case-body">
+            <span class="case-cat">Urjika Consulting &amp; Engineering Solutions Pvt. Ltd.</span>
+            <h3 class="case-title">CNG &amp; CBG Cascades Design, Assembly &amp; O&amp;M</h3>
+            <div class="case-meta">
+              <span><strong>Scope:</strong> Design, assembly, and installation of cascades</span>
+              <span><strong>Support:</strong> Service and operational maintenance</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-img-wrap">
+            <span class="case-pill">MRU &amp; CDU</span>
+            <img id="siteProjImg2" src="./about_cng_plant_1798689371596.jpg" alt="Mobile Refueling Units and CDU" />
+          </div>
+          <div class="case-body">
+            <span class="case-cat">Chroma Power System India Pvt. Ltd., Noida</span>
+            <h3 class="case-title">MRU, CDU &amp; CNG Dispensers Assembly &amp; Commissioning</h3>
+            <div class="case-meta">
+              <span><strong>Scope:</strong> Design, assembly &amp; installation of MRU &amp; CDU units</span>
+              <span><strong>Support:</strong> Commissioning &amp; operational maintenance</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-img-wrap">
+            <span class="case-pill">ONGOING SINCE 2021</span>
+            <img id="siteProjImg3" src="./cta_biogas_dusk_1798689371355.jpg" alt="IGL CNG Dispensers O&amp;M" />
+          </div>
+          <div class="case-body">
+            <span class="case-cat">Virtuoso Technology India Pvt. Ltd. (for IGL), Delhi</span>
+            <h3 class="case-title">CNG Dispensers Commissioning &amp; O&amp;M Contract</h3>
+            <div class="case-meta">
+              <span><strong>Scope:</strong> Commissioning, operations, maintenance &amp; service</span>
+              <span><strong>Status:</strong> Ongoing multi-year project since 2021</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Custom Gallery Images added via Company Admin Panel -->
+      <div class="gallery-strip" id="customGalleryStrip">
+        <div class="eyebrow">SITE GALLERY</div>
+        <h3 style="font-family: var(--font-display); font-size: 24px; color: var(--navy-900);">Field &amp; Equipment Photos</h3>
+        <div class="gallery-grid" id="customGalleryGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT US SPLIT SECTION ================= -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow">CONTACT US</div>
+        <h2 class="section-title">Let’s build clean energy infrastructure, together.</h2>
+        <p style="color: var(--slate-600); margin-top: 12px;">
+          Reach out to <strong id="contactCompanyNameLabel">Nextro Energy Enterprises</strong> for CNG, CBG, Hydrogen, PLC/SCADA Automation, Orbital Welding, Electricals, O&amp;M, or Spare Parts.
+        </p>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <span class="contact-icon">🏢</span>
+            <div>
+              <h5>Registered Office</h5>
+              <p id="dispRegOffice">Patel Nagar, Babarpur, Ajitmal, Auraiya, Uttar Pradesh – 206121</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <h5>Branch Office</h5>
+              <p id="dispBranchOffice">B-17, Near Metro Pillar No. 163, New Ashok Nagar, New Delhi – 110096</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <h5>Phone &amp; WhatsApp</h5>
+              <p><a id="dispPhone1Link" href="tel:+919716588121"><span id="dispPhone1">+91 9716588121</span></a> &nbsp;·&nbsp; <a id="dispPhone2Link" href="tel:+918368739617"><span id="dispPhone2">+91 8368739617</span></a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <h5>Email</h5>
+              <p><a id="dispEmailLink" href="mailto:nextroenergyenterprises@gmail.com"><span id="dispEmail">nextroenergyenterprises@gmail.com</span></a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Tell us about your project</h3>
+        <p>Select your required service and our engineering team will respond promptly.</p>
+
+        <form id="enquiryForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fName">Full Name *</label>
+              <input class="form-control" id="fName" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="fEmail">Email Address *</label>
+              <input class="form-control" id="fEmail" type="email" placeholder="name@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="fPhone">Phone Number *</label>
+              <input class="form-control" id="fPhone" type="tel" placeholder="+91 98..." required />
+            </div>
+            <div class="form-group">
+              <label for="fCompany">Company Name</label>
+              <input class="form-control" id="fCompany" type="text" placeholder="Organization name" />
+            </div>
+            <div class="form-group form-full">
+              <label for="fService">Service / Product Required</label>
+              <select class="form-control" id="fService"></select>
+            </div>
+            <div class="form-group form-full">
+              <label for="fMessage">Project Details</label>
+              <textarea class="form-control" id="fMessage" rows="4" placeholder="Share location, scope, pressure rating, or timeline..."></textarea>
+            </div>
+          </div>
+
+          <div class="form-submit-row">
+            <span class="form-status" id="formStatus">✓ Enquiry recorded! Our team will contact you shortly.</span>
+            <button type="submit" class="btn btn-primary">Send Enquiry →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-box">
+        <div class="footer-logo-wrap">
+          <img id="siteLogoFooter" src="./nextro-logo1.png" alt="Nextro Energy Enterprises Logo" />
+        </div>
+        <p>
+          <strong id="footerCompanyName" style="color: #fff;">Nextro Energy Enterprises</strong> — Energy, Efficiency, Excellence. Specialized engineering, cascade assembly, HP CNG/CBG/Hydrogen piping, orbital welding, PLC/SCADA automation, electricals, O&amp;M &amp; supplies.
+        </p>
+        <div class="footer-iso-row">
+          <span class="iso-badge">CNG · CBG · H₂</span>
+          <span class="iso-badge">PLC &amp; SCADA</span>
+          <span class="iso-badge">24/7 O&amp;M</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Core Services</h4>
+        <ul class="footer-links">
+          <li><a href="#services">CNG &amp; CBG Cascades Assembling</a></li>
+          <li><a href="#services">Mobile Refueling Units (MRU)</a></li>
+          <li><a href="#services">CDU &amp; CNG Dispensers</a></li>
+          <li><a href="#services">CNG Dispensers – O&amp;M</a></li>
+          <li><a href="#services">Hydrogen Gas System Solutions</a></li>
+          <li><a href="#consultancy">Consultancy Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Piping, Automation &amp; Supplies</h4>
+        <ul class="footer-links">
+          <li><a href="#services">HP Tube Laying – CNG &amp; CBG</a></li>
+          <li><a href="#services">Orbital Welding</a></li>
+          <li><a href="#services">Electrical Installations</a></li>
+          <li><a href="#services">Automation &amp; Instrumentation</a></li>
+          <li><a href="#services">Products &amp; Supplies</a></li>
+          <li><a href="#process">8-Step Execution Process</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <div class="footer-contact-text">
+          <p><strong>Registered Office:</strong><br><span id="footRegOffice">Patel Nagar, Babarpur, Ajitmal, Auraiya, Uttar Pradesh – 206121</span></p>
+          <p style="margin-top: 8px;"><strong>Branch Office:</strong><br><span id="footBranchOffice">B-17, Near Metro Pillar No. 163, New Ashok Nagar, New Delhi – 110096</span></p>
+          <p style="margin-top: 8px;"><strong>Phone:</strong> <span id="footPhone1">+91 9716588121</span>, <span id="footPhone2">+91 8368739617</span></p>
+          <p style="margin-top: 4px;"><strong>Email:</strong> <span id="footEmail">nextroenergyenterprises@gmail.com</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 <span id="copyrightCompany">Nextro Energy Enterprises</span>. All rights reserved.</span>
+        <span>ENERGY · EFFICIENCY · EXCELLENCE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SERVICE DETAIL MODAL ================= -->
+  <div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeServiceModal()" aria-label="Close modal">×</button>
+      <h3 id="modalTitle">Service Title</h3>
+      <div class="modal-client" id="modalClient">Client: ...</div>
+      <ul class="modal-scope-list" id="modalScopeList"></ul>
+      <button class="btn btn-primary" id="modalQuoteBtn" style="width: 100%;">Enquire About This Service →</button>
+    </div>
+  </div>
+
+  <!-- ================= COMPANY-ONLY ADMIN PANEL (HIDDEN FROM PUBLIC) ================= -->
+  <div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="admin-card">
+      <div class="admin-header">
+        <div>
+          <h3 id="adminModalTitle">Nextro Energy — Company Admin Console</h3>
+          <span>Internal control panel (hidden from public visitors) · Open via #admin or Ctrl+Shift+A</span>
+        </div>
+        <button class="modal-close" style="position: static;" onclick="closeAdminPanel()" aria-label="Close Admin Panel">×</button>
+      </div>
+
+      <!-- PIN Gate -->
+      <div id="adminPinGate" style="padding: 40px 24px; text-align: center; max-width: 400px; margin: 0 auto;">
+        <h4 style="font-family: var(--font-display); font-size: 20px; color: var(--navy-900); margin-bottom: 8px;">Company Admin Login</h4>
+        <p style="font-size: 13px; color: var(--slate-600); margin-bottom: 18px;">Enter your Company PIN to manage services, banners, and images.</p>
+        <form id="adminPinForm" style="display: flex; flex-direction: column; gap: 12px;">
+          <input class="form-control" id="adminPinInput" type="password" placeholder="Enter PIN (default: 1234)" required style="text-align: center; font-size: 16px; letter-spacing: 0.2em;" />
+          <span id="adminPinError" style="font-size: 12px; color: #dc2626; display: none; font-weight: 700;">Incorrect PIN. Try again.</span>
+          <button type="submit" class="btn btn-primary">Unlock Admin Console →</button>
+        </form>
+      </div>
+
+      <!-- Unlocked Admin Dashboard -->
+      <div id="adminDashboardWrap" style="display: none; flex-direction: column; flex: 1; overflow: hidden;">
+        <div class="admin-tabs">
+          <button class="admin-tab-btn active" data-admin-tab="services">1. Services (Add / Edit / Delete)</button>
+          <button class="admin-tab-btn" data-admin-tab="banners">2. Hero Banners (Add / Delete)</button>
+          <button class="admin-tab-btn" data-admin-tab="images">3. Site Images &amp; Gallery</button>
+          <button class="admin-tab-btn" data-admin-tab="company">4. Company Info, PIN &amp; Backup</button>
+        </div>
+
+        <div class="admin-body">
+          <!-- TAB 1: SERVICES MANAGER -->
+          <div class="admin-panel-pane active" id="adminPane-services">
+            <div class="admin-split">
+              <div>
+                <h4 style="font-family: var(--font-display); margin-bottom: 10px;">Existing Services (<span id="adminServiceCount">0</span>)</h4>
+                <div class="admin-list" id="adminServicesList"></div>
+              </div>
+
+              <div class="admin-form-box">
+                <h4 id="adminServiceFormTitle">Add New Service</h4>
+                <form id="adminServiceForm">
+                  <input type="hidden" id="srvEditIdx" value="-1" />
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="srvTitle">Service Title *</label>
+                    <input class="form-control" id="srvTitle" type="text" required placeholder="e.g., CNG Compressor Overhauling" />
+                  </div>
+                  <div class="form-grid" style="margin-bottom: 10px;">
+                    <div class="form-group">
+                      <label for="srvBadge">Badge / Tag *</label>
+                      <input class="form-control" id="srvBadge" type="text" required placeholder="e.g., 13 · MAINTENANCE" />
+                    </div>
+                    <div class="form-group">
+                      <label for="srvScopeTag">Footer Pill</label>
+                      <input class="form-control" id="srvScopeTag" type="text" placeholder="e.g., Turnkey Execution" />
+                    </div>
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="srvClient">Client(s) / Subtitle *</label>
+                    <input class="form-control" id="srvClient" type="text" required placeholder="e.g., Client: IGL / GAIL Gas Ltd." />
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="srvDesc">Short Description *</label>
+                    <textarea class="form-control" id="srvDesc" rows="2" required placeholder="Brief summary shown on the service card..."></textarea>
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="srvBullets">Scope Bullet Points (one per line)</label>
+                    <textarea class="form-control" id="srvBullets" rows="3" placeholder="Design and assembly&#10;Installation and testing"></textarea>
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="srvImageFile">Service Image (optional upload)</label>
+                    <input class="form-control" id="srvImageFile" type="file" accept="image/*" />
+                    <input type="hidden" id="srvImageData" value="" />
+                  </div>
+                  <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 14px;">
+                    <input type="checkbox" id="srvFeatured" />
+                    <label for="srvFeatured" style="margin: 0; font-size: 13px; font-weight: 700;">Show in Top Featured Row</label>
+                  </div>
+                  <div style="display: flex; gap: 10px;">
+                    <button type="submit" class="btn btn-primary btn-sm" id="srvSaveBtn">+ Add Service</button>
+                    <button type="button" class="btn btn-secondary btn-sm" onclick="resetServiceForm()">Clear</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: HERO BANNERS MANAGER -->
+          <div class="admin-panel-pane" id="adminPane-banners">
+            <div class="admin-split">
+              <div>
+                <h4 style="font-family: var(--font-display); margin-bottom: 10px;">Hero Banners (<span id="adminBannerCount">0</span>)</h4>
+                <div class="admin-list" id="adminBannersList"></div>
+              </div>
+
+              <div class="admin-form-box">
+                <h4>Add New Hero Banner</h4>
+                <form id="adminBannerForm">
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="bnTabNum">Tab Number / Label *</label>
+                    <input class="form-control" id="bnTabNum" type="text" required placeholder="e.g., 05 · NEW LAUNCH" />
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="bnTabTitle">Bottom Tab Title *</label>
+                    <input class="form-control" id="bnTabTitle" type="text" required placeholder="e.g., Hydrogen &amp; SCADA" />
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="bnKicker">Top Kicker Badge *</label>
+                    <input class="form-control" id="bnKicker" type="text" required placeholder="e.g., HYDROGEN &amp; AUTOMATION" />
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="bnHeadline">Hero Headline *</label>
+                    <input class="form-control" id="bnHeadline" type="text" required placeholder="e.g., Next-Gen Hydrogen &amp; SCADA Systems" />
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="bnDesc">Hero Description *</label>
+                    <textarea class="form-control" id="bnDesc" rows="2" required placeholder="Banner subtitle text..."></textarea>
+                  </div>
+                  <div class="form-group" style="margin-bottom: 14px;">
+                    <label for="bnImageFile">Upload Banner Image (optional)</label>
+                    <input class="form-control" id="bnImageFile" type="file" accept="image/*" />
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-sm">+ Add Hero Banner</button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: SITE IMAGES & GALLERY -->
+          <div class="admin-panel-pane" id="adminPane-images">
+            <h4 style="font-family: var(--font-display); margin-bottom: 12px;">Replace Core Website Images</h4>
+            <div class="admin-img-grid" style="margin-bottom: 28px;">
+              <div class="admin-img-slot">
+                <strong style="font-size: 13px;">Company Logo</strong>
+                <img id="prevLogo" src="./nextro-logo1.png" alt="Logo preview" />
+                <input type="file" accept="image/*" class="form-control" onchange="uploadCoreImage(event, 'logo')" />
+              </div>
+              <div class="admin-img-slot">
+                <strong style="font-size: 13px;">About Section Photo</strong>
+                <img id="prevAbout" src="./about_cng_plant_1798689371596.jpg" alt="About preview" />
+                <input type="file" accept="image/*" class="form-control" onchange="uploadCoreImage(event, 'aboutImg')" />
+              </div>
+              <div class="admin-img-slot">
+                <strong style="font-size: 13px;">CTA Banner Background</strong>
+                <img id="prevCta" src="./cta_biogas_dusk_1798689371355.jpg" alt="CTA preview" />
+                <input type="file" accept="image/*" class="form-control" onchange="uploadCoreImage(event, 'ctaImg')" />
+              </div>
+              <div class="admin-img-slot">
+                <strong style="font-size: 13px;">Project Card 1 Photo</strong>
+                <img id="prevProj1" src="./hero_cng_station_1798689371084.jpg" alt="Project 1 preview" />
+                <input type="file" accept="image/*" class="form-control" onchange="uploadCoreImage(event, 'projImg1')" />
+              </div>
+              <div class="admin-img-slot">
+                <strong style="font-size: 13px;">Project Card 2 Photo</strong>
+                <img id="prevProj2" src="./about_cng_plant_1798689371596.jpg" alt="Project 2 preview" />
+                <input type="file" accept="image/*" class="form-control" onchange="uploadCoreImage(event, 'projImg2')" />
+              </div>
+              <div class="admin-img-slot">
+                <strong style="font-size: 13px;">Project Card 3 Photo</strong>
+                <img id="prevProj3" src="./cta_biogas_dusk_1798689371355.jpg" alt="Project 3 preview" />
+                <input type="file" accept="image/*" class="form-control" onchange="uploadCoreImage(event, 'projImg3')" />
+              </div>
+            </div>
+
+            <div class="admin-form-box">
+              <h4>Add Extra Photos to Site Gallery</h4>
+              <form id="adminGalleryForm" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 16px;">
+                <div class="form-group" style="flex: 1; min-width: 200px;">
+                  <label for="galCaption">Photo Caption *</label>
+                  <input class="form-control" id="galCaption" type="text" required placeholder="e.g., IGL Station Commissioning" />
+                </div>
+                <div class="form-group" style="flex: 1; min-width: 200px;">
+                  <label for="galFile">Select Image *</label>
+                  <input class="form-control" id="galFile" type="file" accept="image/*" required />
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">+ Add to Gallery</button>
+              </form>
+              <div class="admin-list" id="adminGalleryList"></div>
+            </div>
+          </div>
+
+          <!-- TAB 4: COMPANY INFO, PIN & BACKUP -->
+          <div class="admin-panel-pane" id="adminPane-company">
+            <div class="admin-split">
+              <div class="admin-form-box">
+                <h4>Update Company Details</h4>
+                <form id="adminCompanyForm">
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="cmpName">Company Name</label>
+                    <input class="form-control" id="cmpName" type="text" required />
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="cmpReg">Registered Office</label>
+                    <textarea class="form-control" id="cmpReg" rows="2" required></textarea>
+                  </div>
+                  <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="cmpBranch">Branch Office</label>
+                    <textarea class="form-control" id="cmpBranch" rows="2" required></textarea>
+                  </div>
+                  <div class="form-grid" style="margin-bottom: 10px;">
+                    <div class="form-group">
+                      <label for="cmpPhone1">Phone 1</label>
+                      <input class="form-control" id="cmpPhone1" type="text" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="cmpPhone2">Phone 2</label>
+                      <input class="form-control" id="cmpPhone2" type="text" required />
+                    </div>
+                  </div>
+                  <div class="form-grid" style="margin-bottom: 14px;">
+                    <div class="form-group">
+                      <label for="cmpEmail">Email</label>
+                      <input class="form-control" id="cmpEmail" type="email" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="cmpPin">Admin PIN</label>
+                      <input class="form-control" id="cmpPin" type="text" required />
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-sm">Save Company Details</button>
+                </form>
+              </div>
+
+              <div class="admin-form-box">
+                <h4>Backup &amp; Reset</h4>
+                <p style="font-size: 13px; color: var(--slate-600); margin-bottom: 16px;">
+                  All changes you make in the Admin Console are saved in your browser. You can export a JSON backup file or reset everything to defaults.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                  <button type="button" class="btn btn-secondary btn-sm" onclick="exportSiteBackup()">⬇ Export Website Data (JSON)</button>
+                  <label class="btn btn-outline-light btn-sm" style="color: var(--navy-900); border-color: #cbd5e1; cursor: pointer;">
+                    ⬆ Import Backup (JSON)
+                    <input type="file" accept="application/json" style="display: none;" onchange="importSiteBackup(event)" />
+                  </label>
+                  <button type="button" class="btn btn-danger btn-sm" onclick="resetAllDefaults()">↺ Reset All to Default</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-toast" id="adminToast">Saved!</div>
+
+  <!-- ================= FLOATING ACTIONS ================= -->
+  <div class="floating-actions">
+    <button class="fab-btn fab-top" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Back to top">↑</button>
+    <a class="fab-btn fab-wa" href="https://wa.me/919716588121" target="_blank" rel="noopener" aria-label="WhatsApp Enquiry">💬</a>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'nextro_cms_state_v2';
+
+    const DEFAULT_STATE = {
+      pin: '1234',
+      company: {
+        name: 'Nextro Energy Enterprises',
+        regOffice: 'Patel Nagar, Babarpur, Ajitmal, Auraiya, Uttar Pradesh – 206121',
+        branchOffice: 'B-17, Near Metro Pillar No. 163, New Ashok Nagar, New Delhi – 110096',
+        phone1: '+91 9716588121',
+        phone2: '+91 8368739617',
+        email: 'nextroenergyenterprises@gmail.com'
+      },
+      images: {
+        logo: './nextro-logo1.png',
+        aboutImg: './about_cng_plant_1798689371596.jpg',
+        ctaImg: './cta_biogas_dusk_1798689371355.jpg',
+        projImg1: './hero_cng_station_1798689371084.jpg',
+        projImg2: './about_cng_plant_1798689371596.jpg',
+        projImg3: './cta_biogas_dusk_1798689371355.jpg'
+      },
+      gallery: [],
+      banners: [
+        {
+          tabNum: '01 · STORAGE',
+          tabLabel: 'CNG & CBG Cascades',
+          kicker: 'CNG · CBG · HYDROGEN · AUTOMATION · SUPPLIES',
+          title: 'Complete <span>CNG, CBG &amp; Hydrogen</span> Infrastructure Engineering',
+          desc: 'Nextro Energy Enterprises delivers Cascade Assembling, MRU, CDU & Hydrogen Gas Systems, High-Pressure Tube Laying, Orbital Welding, PLC/SCADA Automation, Station Electricals & Industrial Supplies.',
+          bg: './hero_cng_station_1798689371084.jpg'
+        },
+        {
+          tabNum: '02 · REFUELING',
+          tabLabel: 'MRU, CDU & Dispensers',
+          kicker: '02 · REFUELING SKIDS & DISPENSERS',
+          title: '<span>MRU, CDU</span> &amp; CNG Dispenser Commissioning',
+          desc: 'End-to-end assembly, commissioning, and O&M of Mobile Refueling Units (MRU) and Compressor Dispenser Units (CDU) for Chroma Power System India Pvt. Ltd., Noida.',
+          bg: './about_cng_plant_1798689371596.jpg'
+        },
+        {
+          tabNum: '03 · PIPING & H₂',
+          tabLabel: 'HP Tubing & Hydrogen',
+          kicker: '03 · CNG, CBG & HYDROGEN PIPING',
+          title: 'HP Tube Laying, <span>Hydrogen</span> &amp; Orbital Welding',
+          desc: 'Precision SS high-pressure tube laying, orbital welding, and Hydrogen Gas System Solutions across IGL, IOCL, GAIL Gas, HPCL, BPCL, Think Gas, Praj Industries & Reliance Bio Energy.',
+          bg: './hero_cng_station_1798689371084.jpg'
+        },
+        {
+          tabNum: '04 · AUTOMATION & O&M',
+          tabLabel: 'SCADA, O&M & Supplies',
+          kicker: '04 · AUTOMATION, O&M & SUPPLIES',
+          title: 'PLC/SCADA <span>Automation</span>, O&amp;M &amp; Supplies',
+          desc: 'Ongoing IGL O&M since 2021, GAIL Gas electricals, PLC/HMI/SCADA & IIoT automation, plus ready-stock HP fittings, SS tubes, dispenser & compressor spares.',
+          bg: './cta_biogas_dusk_1798689371355.jpg'
+        }
+      ],
+      services: [
+        {
+          badge: '01 · CASCADE ASSEMBLY',
+          client: 'Client: Urjika Consulting & Engineering Solutions Pvt. Ltd.',
+          title: 'CNG & CBG Cascades Assembling',
+          desc: 'Complete design, in-house assembly, and on-site installation of high-pressure CNG & CBG cascades, backed by preventive service and operational maintenance.',
+          scopeTag: 'Design · Assembly · Installation · O&M',
+          featured: true,
+          wide: false,
+          img: '',
+          svg: '<svg width="200" height="130" viewBox="0 0 200 130" fill="none"><rect x="20" y="18" width="160" height="94" rx="8" fill="#F8FAFC" stroke="#071A3C" stroke-width="2.5"/><rect x="34" y="30" width="22" height="70" rx="11" fill="#2E8B32"/><rect x="62" y="30" width="22" height="70" rx="11" fill="#2E8B32"/><rect x="90" y="30" width="22" height="70" rx="11" fill="#2E8B32"/><rect x="118" y="30" width="22" height="70" rx="11" fill="#071A3C"/><rect x="146" y="30" width="22" height="70" rx="11" fill="#071A3C"/><path d="M30 24H170" stroke="#475569" stroke-width="2"/></svg>',
+          bullets: ['Design, assembly, and installation of CNG & CBG cascades', 'Service and operational maintenance']
+        },
+        {
+          badge: '02 · MOBILE REFUELING',
+          client: 'Client: Chroma Power System India Pvt. Ltd., Noida, U.P.',
+          title: 'Mobile Refueling Units (MRU)',
+          desc: 'End-to-end engineering, skid assembly, installation, commissioning, and ongoing operational maintenance of Mobile Refueling Units for rapid CNG deployment.',
+          scopeTag: 'Design · Assembly · Commissioning · O&M',
+          featured: true,
+          wide: false,
+          img: '',
+          svg: '<svg width="200" height="130" viewBox="0 0 200 130" fill="none"><rect x="24" y="36" width="112" height="58" rx="6" fill="#071A3C"/><path d="M136 50H168L178 70V94H136V50Z" fill="#2E8B32"/><rect x="144" y="56" width="20" height="16" rx="2" fill="#FFFFFF"/><circle cx="54" cy="98" r="13" fill="#334155" stroke="#FFFFFF" stroke-width="3"/><circle cx="108" cy="98" r="13" fill="#334155" stroke="#FFFFFF" stroke-width="3"/><circle cx="158" cy="98" r="13" fill="#334155" stroke="#FFFFFF" stroke-width="3"/><rect x="34" y="46" width="90" height="14" rx="7" fill="#2E8B32"/><rect x="34" y="66" width="90" height="14" rx="7" fill="#94A3B8"/></svg>',
+          bullets: ['Design, assembly, and installation of MRU units', 'Commissioning and operational maintenance']
+        },
+        {
+          badge: '03 · DISPENSING',
+          client: 'Chroma Power System, Noida',
+          title: 'CDU & CNG Dispensers',
+          desc: 'Design, assembly, installation, commissioning & O&M of Compressor Dispenser Units and dispensers.',
+          scopeTag: 'CDU & Dispensers',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="110" height="110" viewBox="0 0 110 110" fill="none"><rect x="28" y="16" width="54" height="78" rx="6" fill="#071A3C"/><rect x="36" y="24" width="38" height="22" rx="3" fill="#EEF4F0"/><rect x="36" y="54" width="38" height="10" rx="2" fill="#2E8B32"/><path d="M82 38C92 38 94 56 84 68" stroke="#2E8B32" stroke-width="3" stroke-linecap="round"/></svg>',
+          bullets: ['Design, assembly, and installation of CDU units', 'Commissioning and operational maintenance of CDU & CNG dispensers']
+        },
+        {
+          badge: '04 · SINCE 2021',
+          client: 'Virtuoso Technology (for IGL), Delhi',
+          title: 'CNG Dispensers – O&M',
+          desc: 'Commissioning, operations, preventive maintenance & service contract in Delhi since 2021.',
+          scopeTag: 'Ongoing O&M Contract',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="110" height="110" viewBox="0 0 110 110" fill="none"><circle cx="55" cy="55" r="34" stroke="#071A3C" stroke-width="3" stroke-dasharray="6 4"/><path d="M44 44L66 66M66 44L44 66" stroke="#2E8B32" stroke-width="4" stroke-linecap="round"/><circle cx="55" cy="55" r="10" fill="#2E8B32"/></svg>',
+          bullets: ['Commissioning, operations, maintenance, and service contract', 'Ongoing project since 2021']
+        },
+        {
+          badge: '05 · CNG PIPING',
+          client: 'IGL, IOCL, GAIL, HPCL, BPCL, Think Gas',
+          title: 'HP Tube Laying – CNG',
+          desc: 'High-pressure SS tubing project execution and mechanical installation across leading CGDs.',
+          scopeTag: 'Mechanical Execution',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="120" height="110" viewBox="0 0 120 110" fill="none"><path d="M16 74H52V36H104" stroke="#071A3C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 74H52V36H104" stroke="#2E8B32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="52" cy="74" r="6" fill="#2E8B32"/><circle cx="52" cy="36" r="6" fill="#2E8B32"/></svg>',
+          bullets: ['Project execution and mechanical installation work for CNG stations']
+        },
+        {
+          badge: '06 · CBG PIPING',
+          client: 'IGL, Praj, Reliance Bio Energy, IOCL CBG',
+          title: 'HP Tube Laying – CBG',
+          desc: 'High-pressure Compressed Bio-Gas plant execution and mechanical tubing installation.',
+          scopeTag: 'High-Pressure CBG',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="120" height="110" viewBox="0 0 120 110" fill="none"><rect x="20" y="34" width="32" height="44" rx="16" fill="#071A3C"/><path d="M52 56H102" stroke="#2E8B32" stroke-width="6" stroke-linecap="round"/><path d="M74 36V76" stroke="#071A3C" stroke-width="4" stroke-linecap="round"/></svg>',
+          bullets: ['Project execution and mechanical installation work', 'High-pressure CBG piping systems']
+        },
+        {
+          badge: '07 · PRECISION WELD',
+          client: 'Client: GAIL Gas Ltd.',
+          title: 'Orbital Welding',
+          desc: 'Zero-leak SS tube laying and pressure testing executed through automated orbital welding.',
+          scopeTag: 'SS Tube & Testing',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="120" height="110" viewBox="0 0 120 110" fill="none"><line x1="16" y1="55" x2="104" y2="55" stroke="#071A3C" stroke-width="10" stroke-linecap="round"/><circle cx="60" cy="55" r="14" fill="#FFFFFF" stroke="#2E8B32" stroke-width="4"/><circle cx="60" cy="55" r="4" fill="#2E8B32"/></svg>',
+          bullets: ['SS tube laying and pressure testing executed through automated orbital welding process']
+        },
+        {
+          badge: '08 · ELECTRICALS',
+          client: 'Client: GAIL Gas Ltd.',
+          title: 'Electrical Installations',
+          desc: 'Electrical cabling and panel installations for FDODO, DODO, RO, and CNG stations.',
+          scopeTag: 'Cabling & Panels',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="110" height="110" viewBox="0 0 110 110" fill="none"><rect x="26" y="20" width="58" height="70" rx="6" fill="#071A3C"/><path d="M58 32L44 56H56L52 78L68 50H56L58 32Z" fill="#2E8B32"/></svg>',
+          bullets: ['Electrical cabling and panel installations for FDODO, DODO, RO, and CNG stations']
+        },
+        {
+          badge: '09 · CONSULTANCY',
+          client: 'End-to-End Advisory',
+          title: 'Consultancy Services',
+          desc: 'Design, installation & O&M for Dispensers, MRU, Type-4 Cascades, Priority Panels, CDU & LCV Posts.',
+          scopeTag: '6 Core Verticals',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="120" height="110" viewBox="0 0 120 110" fill="none"><rect x="18" y="30" width="24" height="50" rx="5" fill="#071A3C"/><rect x="48" y="22" width="24" height="58" rx="5" fill="#2E8B32"/><rect x="78" y="36" width="24" height="44" rx="5" fill="#071A3C"/></svg>',
+          bullets: ['CNG & CBG dispensers', 'Mobile Refueling Units (MRU)', 'CNG Type-4 cascades', 'Priority panels for boosters and compressors', 'Compressor Dispenser Units (CDU)', 'LCV fill posts']
+        },
+        {
+          badge: '10 · HYDROGEN H₂',
+          client: 'High-Pressure H₂ Engineering',
+          title: 'Hydrogen Gas System Solutions',
+          desc: 'Hydrogen tube & fittings installation, HP gas distribution, pressure testing, commissioning & safety audits.',
+          scopeTag: 'H₂ Piping & Compliance',
+          featured: false,
+          wide: false,
+          img: '',
+          svg: '<svg width="120" height="110" viewBox="0 0 120 110" fill="none"><circle cx="42" cy="55" r="20" fill="#071A3C"/><circle cx="78" cy="55" r="20" fill="#2E8B32"/><path d="M56 55H64" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/><text x="36" y="60" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="14" font-weight="700">H</text><text x="72" y="60" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="14" font-weight="700">H</text></svg>',
+          bullets: ['Hydrogen Tube and Fittings Installation', 'High-Pressure Gas Distribution Systems', 'Pressure Testing & Commissioning', 'Safety Audits and Compliance Support', 'Industrial Gas System Engineering Solutions']
+        },
+        {
+          badge: '11 · AUTOMATION & IIoT',
+          client: 'PLC · HMI · SCADA · IIoT · Modbus',
+          title: 'Automation & Instrumentation',
+          desc: 'PLC programming & commissioning, HMI & SCADA development, Industrial IoT (IIoT), remote monitoring, control panel manufacturing, loop checking, flow meter integration, and RS-485 / Modbus DAQ systems.',
+          scopeTag: 'PLC · SCADA · IIoT · Panels · Instrumentation',
+          featured: false,
+          wide: true,
+          img: '',
+          svg: '<svg width="240" height="90" viewBox="0 0 240 90" fill="none"><rect x="16" y="18" width="56" height="54" rx="8" fill="#071A3C"/><rect x="26" y="28" width="36" height="16" rx="3" fill="#2E8B32"/><rect x="92" y="18" width="56" height="54" rx="8" fill="#2E8B32"/><circle cx="120" cy="45" r="12" fill="#FFFFFF"/><rect x="168" y="18" width="56" height="54" rx="8" fill="#071A3C"/><path d="M180 54L192 40L202 48L214 32" stroke="#2E8B32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 45H92M148 45H168" stroke="#475569" stroke-width="2.5" stroke-dasharray="4 3"/></svg>',
+          bullets: ['PLC Programming and Commissioning', 'HMI & SCADA Development', 'Industrial IoT (IIoT) Solutions & Remote Monitoring Systems', 'Process Automation Solutions & Control Panel Design & Manufacturing', 'Instrumentation Installation & Loop Checking', 'Flow Meter Configuration & Integration', 'RS-485 / Modbus Communication Systems', 'Data Acquisition and Monitoring Systems']
+        },
+        {
+          badge: '12 · PRODUCTS & SPARES',
+          client: 'Ready-Stock Industrial Components & Spares',
+          title: 'Products & Supplies',
+          desc: 'HP CNG/CBG/Hydrogen fittings, SS tubes & accessories, PLC/HMI/SCADA hardware, industrial sensors, electrical panels, SMPS, tools, batteries, CNG dispenser spares, compressor spares & industrial electronics.',
+          scopeTag: 'Fittings · SS Tubes · Spares · Electronics',
+          featured: false,
+          wide: true,
+          img: '',
+          svg: '<svg width="240" height="90" viewBox="0 0 240 90" fill="none"><rect x="18" y="22" width="46" height="46" rx="8" fill="#071A3C"/><circle cx="41" cy="45" r="10" stroke="#2E8B32" stroke-width="3.5"/><rect x="97" y="22" width="46" height="46" rx="8" fill="#2E8B32"/><path d="M120 32V58M107 45H133" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/><rect x="176" y="22" width="46" height="46" rx="8" fill="#071A3C"/><rect x="188" y="34" width="22" height="22" rx="4" fill="#EEF4F0"/></svg>',
+          bullets: ['High-Pressure CNG/CBG/Hydrogen Fittings & Stainless Steel Tubes and Accessories', 'PLC, HMI and SCADA Components & Automation Hardware / Industrial Electronics', 'Industrial Sensors and Instruments', 'Electrical Panels and Components, SMPS & Power Supply Systems', 'Electrical Tools and Equipment, Batteries and Energy Storage Solutions', 'CNG Dispenser Spare Parts & Compressor Spare Parts']
+        }
+      ]
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(DEFAULT_STATE);
+        const parsed = JSON.parse(raw);
+        return {
+          pin: parsed.pin || '1234',
+          company: { ...DEFAULT_STATE.company, ...(parsed.company || {}) },
+          images: { ...DEFAULT_STATE.images, ...(parsed.images || {}) },
+          gallery: Array.isArray(parsed.gallery) ? parsed.gallery : [],
+          banners: Array.isArray(parsed.banners) && parsed.banners.length ? parsed.banners : structuredClone(DEFAULT_STATE.banners),
+          services: Array.isArray(parsed.services) ? parsed.services : structuredClone(DEFAULT_STATE.services)
+        };
+      } catch {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    let siteState = loadState();
+    let activeBannerIndex = 0;
+    let adminUnlocked = false;
+
+    function saveState(msg = 'Changes saved!') {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(siteState));
+      } catch (e) {
+        alert('Storage limit reached (try smaller images).');
+        return;
+      }
+      renderAll();
+      showToast(msg);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('adminToast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2600);
+    }
+
+    function readImageFile(file, callback) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => callback(e.target.result);
+      reader.readAsDataURL(file);
+    }
+
+    // ================= RENDER WEBSITE =================
+    function renderAll() {
+      renderCompanyAndImages();
+      renderHeroBanners();
+      renderServices();
+      renderGallery();
+      renderAdminLists();
+    }
+
+    function renderCompanyAndImages() {
+      const c = siteState.company;
+      const imgs = siteState.images;
+
+      document.getElementById('siteLogoHeader').src = imgs.logo;
+      document.getElementById('siteLogoFooter').src = imgs.logo;
+      document.getElementById('siteAboutImage').src = imgs.aboutImg;
+      document.getElementById('siteCtaBanner').style.backgroundImage = `url('${imgs.ctaImg}')`;
+      document.getElementById('siteProjImg1').src = imgs.projImg1;
+      document.getElementById('siteProjImg2').src = imgs.projImg2;
+      document.getElementById('siteProjImg3').src = imgs.projImg3;
+
+      document.getElementById('prevLogo').src = imgs.logo;
+      document.getElementById('prevAbout').src = imgs.aboutImg;
+      document.getElementById('prevCta').src = imgs.ctaImg;
+      document.getElementById('prevProj1').src = imgs.projImg1;
+      document.getElementById('prevProj2').src = imgs.projImg2;
+      document.getElementById('prevProj3').src = imgs.projImg3;
+
+      document.getElementById('contactCompanyNameLabel').textContent = c.name;
+      document.getElementById('footerCompanyName').textContent = c.name;
+      document.getElementById('copyrightCompany').textContent = c.name;
+      document.getElementById('dispRegOffice').textContent = c.regOffice;
+      document.getElementById('footRegOffice').textContent = c.regOffice;
+      document.getElementById('dispBranchOffice').textContent = c.branchOffice;
+      document.getElementById('footBranchOffice').textContent = c.branchOffice;
+
+      document.getElementById('dispPhone1').textContent = c.phone1;
+      document.getElementById('footPhone1').textContent = c.phone1;
+      document.getElementById('dispPhone1Link').href = 'tel:' + c.phone1.replace(/\s+/g, '');
+      document.getElementById('dispPhone2').textContent = c.phone2;
+      document.getElementById('footPhone2').textContent = c.phone2;
+      document.getElementById('dispPhone2Link').href = 'tel:' + c.phone2.replace(/\s+/g, '');
+      document.getElementById('dispEmail').textContent = c.email;
+      document.getElementById('footEmail').textContent = c.email;
+      document.getElementById('dispEmailLink').href = 'mailto:' + c.email;
+
+      document.getElementById('cmpName').value = c.name;
+      document.getElementById('cmpReg').value = c.regOffice;
+      document.getElementById('cmpBranch').value = c.branchOffice;
+      document.getElementById('cmpPhone1').value = c.phone1;
+      document.getElementById('cmpPhone2').value = c.phone2;
+      document.getElementById('cmpEmail').value = c.email;
+      document.getElementById('cmpPin').value = siteState.pin || '1234';
+    }
+
+    function renderHeroBanners() {
+      const banners = siteState.banners;
+      if (activeBannerIndex >= banners.length) activeBannerIndex = 0;
+      const current = banners[activeBannerIndex];
+
+      document.getElementById('heroKicker').textContent = current.kicker;
+      document.getElementById('heroTitle').innerHTML = current.title;
+      document.getElementById('heroDesc').textContent = current.desc;
+      document.getElementById('heroBg').style.backgroundImage = `url('${current.bg || './hero_cng_station_1798689371084.jpg'}')`;
+
+      const tabsGrid = document.getElementById('heroTabsGrid');
+      tabsGrid.innerHTML = banners.map((b, idx) => `
+        <button class="hero-tab-btn ${idx === activeBannerIndex ? 'active' : ''}" onclick="selectBanner(${idx})" role="tab" aria-selected="${idx === activeBannerIndex}">
+          <span class="hero-tab-num">${b.tabNum}</span>
+          <span class="hero-tab-label">${b.tabLabel}</span>
+        </button>
+      `).join('');
+    }
+
+    function selectBanner(idx) {
+      activeBannerIndex = idx;
+      renderHeroBanners();
+    }
+
+    function renderServices() {
+      const list = siteState.services;
+      document.getElementById('kpiServiceCount').textContent = list.length;
+      document.getElementById('servicesSectionHeading').textContent = `Our ${list.length} Specialized CNG, CBG, Hydrogen & Automation Solutions`;
+
+      const featured = [];
+      const secondary = [];
+      list.forEach((srv, idx) => {
+        if (srv.featured) featured.push({ srv, idx });
+        else secondary.push({ srv, idx });
+      });
+
+      const makeCard = ({ srv, idx }, isFeat) => {
+        const visual = srv.img
+          ? `<img class="service-custom-img" src="${srv.img}" alt="${srv.title}" />`
+          : (srv.svg || '<svg width="110" height="110" viewBox="0 0 110 110" fill="none"><rect x="25" y="25" width="60" height="60" rx="12" fill="#071A3C"/><circle cx="55" cy="55" r="14" fill="#2E8B32"/></svg>');
+
+        const wideClass = !isFeat && srv.wide ? 'service-card-wide' : '';
+        const featClass = isFeat ? 'service-card--featured' : '';
+        return `
+          <article class="service-card ${featClass} ${wideClass}">
+            <div class="service-card-stage" ${srv.wide ? 'style="min-height:150px;"' : ''}>
+              <span class="stage-badge">${srv.badge}</span>
+              ${visual}
+            </div>
+            <div class="service-card-body">
+              <div>
+                <div class="service-client-tag">${srv.client}</div>
+                <h3 class="service-card-title">${srv.title}</h3>
+                <p class="service-card-desc">${srv.desc}</p>
+              </div>
+              <div class="service-card-footer">
+                <span class="service-scope-pill">${srv.scopeTag || 'Engineering Solution'}</span>
+                <button class="circle-arrow-btn" onclick="openServiceModal(${idx})" aria-label="View ${srv.title} scope">↗</button>
+              </div>
+            </div>
+          </article>
+        `;
+      };
+
+      document.getElementById('servicesFeaturedGrid').innerHTML = featured.map(x => makeCard(x, true)).join('');
+      document.getElementById('servicesSecondaryGrid').innerHTML = secondary.map(x => makeCard(x, false)).join('');
+
+      document.getElementById('navServicesDropdown').innerHTML = list.map((s, i) =>
+        `<a href="#services" onclick="openServiceModal(${i})">${String(i + 1).padStart(2, '0')}. ${s.title}</a>`
+      ).join('');
+
+      document.getElementById('fService').innerHTML = list.map(s =>
+        `<option value="${s.title.replace(/"/g, '&quot;')}">${s.title}</option>`
+      ).join('');
+    }
+
+    function renderGallery() {
+      const strip = document.getElementById('customGalleryStrip');
+      const grid = document.getElementById('customGalleryGrid');
+      if (!siteState.gallery.length) {
+        strip.classList.remove('has-items');
+        grid.innerHTML = '';
+        return;
+      }
+      strip.classList.add('has-items');
+      grid.innerHTML = siteState.gallery.map(g => `
+        <div class="gallery-card">
+          <img src="${g.img}" alt="${g.caption}" />
+          <p>${g.caption}</p>
+        </div>
+      `).join('');
+    }
+
+    // ================= SERVICE DETAIL MODAL =================
+    const modal = document.getElementById('serviceModal');
+    function openServiceModal(index) {
+      const item = siteState.services[index];
+      if (!item) return;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalClient').textContent = item.client;
+      const list = document.getElementById('modalScopeList');
+      list.innerHTML = (item.bullets || []).map(s => `<li>${s}</li>`).join('');
+      document.getElementById('modalQuoteBtn').onclick = () => {
+        document.getElementById('fService').value = item.title;
+        closeServiceModal();
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      };
+      modal.classList.add('open');
+    }
+    function closeServiceModal() { modal.classList.remove('open'); }
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeServiceModal(); });
+
+    // ================= HIDDEN COMPANY-ONLY ADMIN PANEL =================
+    const adminModal = document.getElementById('adminModal');
+    function openAdminPanel() {
+      adminModal.classList.add('open');
+      if (adminUnlocked) {
+        document.getElementById('adminPinGate').style.display = 'none';
+        document.getElementById('adminDashboardWrap').style.display = 'flex';
+        renderAdminLists();
+      } else {
+        document.getElementById('adminPinGate').style.display = 'block';
+        document.getElementById('adminDashboardWrap').style.display = 'none';
+        document.getElementById('adminPinError').style.display = 'none';
+        document.getElementById('adminPinInput').value = '';
+      }
+    }
+    function closeAdminPanel() {
+      adminModal.classList.remove('open');
+      if (window.location.hash === '#admin') {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    }
+    adminModal.addEventListener('click', (e) => { if (e.target === adminModal) closeAdminPanel(); });
+
+    document.getElementById('adminPinForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const entered = document.getElementById('adminPinInput').value.trim();
+      if (entered === (siteState.pin || '1234')) {
+        adminUnlocked = true;
+        document.getElementById('adminPinGate').style.display = 'none';
+        document.getElementById('adminDashboardWrap').style.display = 'flex';
+        renderAdminLists();
+      } else {
+        document.getElementById('adminPinError').style.display = 'block';
+      }
+    });
+
+    // Open via #admin URL hash or ?admin=1 or Ctrl+Shift+A
+    function checkAdminTrigger() {
+      if (window.location.hash === '#admin' || new URLSearchParams(window.location.search).get('admin') === '1') {
+        openAdminPanel();
+      }
+    }
+    window.addEventListener('hashchange', checkAdminTrigger);
+    document.addEventListener('keydown', (e) => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') {
+        e.preventDefault();
+        openAdminPanel();
+      }
+    });
+
+    document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.admin-tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.admin-panel-pane').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('adminPane-' + btn.dataset.adminTab).classList.add('active');
+      });
+    });
+
+    function renderAdminLists() {
+      document.getElementById('adminServiceCount').textContent = siteState.services.length;
+      document.getElementById('adminServicesList').innerHTML = siteState.services.map((s, idx) => `
+        <div class="admin-list-item">
+          <div>
+            <strong>${idx + 1}. ${s.title}</strong>
+            <small>${s.badge} · ${s.client}</small>
+          </div>
+          <div class="admin-item-actions">
+            <button type="button" class="btn btn-secondary btn-sm" onclick="editService(${idx})">Edit</button>
+            <button type="button" class="btn btn-danger btn-sm" onclick="deleteService(${idx})">Delete</button>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('adminBannerCount').textContent = siteState.banners.length;
+      document.getElementById('adminBannersList').innerHTML = siteState.banners.map((b, idx) => `
+        <div class="admin-list-item">
+          <div>
+            <strong>${b.tabNum} — ${b.tabLabel}</strong>
+            <small>${b.kicker}</small>
+          </div>
+          <div class="admin-item-actions">
+            <button type="button" class="btn btn-danger btn-sm" onclick="deleteBanner(${idx})">Delete</button>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('adminGalleryList').innerHTML = siteState.gallery.length
+        ? siteState.gallery.map((g, idx) => `
+            <div class="admin-list-item">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <img src="${g.img}" alt="" style="width:48px;height:36px;object-fit:cover;border-radius:6px;" />
+                <strong>${g.caption}</strong>
+              </div>
+              <button type="button" class="btn btn-danger btn-sm" onclick="deleteGalleryItem(${idx})">Delete</button>
+            </div>
+          `).join('')
+        : '<p style="font-size:13px;color:var(--slate-600);">No extra gallery photos added yet.</p>';
+    }
+
+    // Service Add / Edit / Delete
+    document.getElementById('srvImageFile').addEventListener('change', (e) => {
+      readImageFile(e.target.files[0], (dataUrl) => {
+        document.getElementById('srvImageData').value = dataUrl;
+      });
+    });
+
+    document.getElementById('adminServiceForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const idx = Number(document.getElementById('srvEditIdx').value);
+      const bulletsRaw = document.getElementById('srvBullets').value.split('\n').map(x => x.trim()).filter(Boolean);
+      const uploadedImg = document.getElementById('srvImageData').value;
+      const existing = idx >= 0 ? siteState.services[idx] : null;
+
+      const obj = {
+        badge: document.getElementById('srvBadge').value.trim(),
+        client: document.getElementById('srvClient').value.trim(),
+        title: document.getElementById('srvTitle').value.trim(),
+        desc: document.getElementById('srvDesc').value.trim(),
+        scopeTag: document.getElementById('srvScopeTag').value.trim() || 'Engineering Solution',
+        featured: document.getElementById('srvFeatured').checked,
+        wide: existing ? existing.wide : false,
+        img: uploadedImg || (existing ? existing.img : ''),
+        svg: existing ? existing.svg : '',
+        bullets: bulletsRaw.length ? bulletsRaw : [document.getElementById('srvDesc').value.trim()]
+      };
+
+      if (idx >= 0) {
+        siteState.services[idx] = obj;
+        saveState('Service updated!');
+      } else {
+        siteState.services.push(obj);
+        saveState('New service added!');
+      }
+      resetServiceForm();
+    });
+
+    function editService(idx) {
+      const s = siteState.services[idx];
+      document.getElementById('srvEditIdx').value = idx;
+      document.getElementById('srvTitle').value = s.title;
+      document.getElementById('srvBadge').value = s.badge;
+      document.getElementById('srvScopeTag').value = s.scopeTag || '';
+      document.getElementById('srvClient').value = s.client;
+      document.getElementById('srvDesc').value = s.desc;
+      document.getElementById('srvBullets').value = (s.bullets || []).join('\n');
+      document.getElementById('srvFeatured').checked = !!s.featured;
+      document.getElementById('srvImageData').value = s.img || '';
+      document.getElementById('adminServiceFormTitle').textContent = 'Edit Service #' + (idx + 1);
+      document.getElementById('srvSaveBtn').textContent = 'Save Changes';
+    }
+
+    function deleteService(idx) {
+      if (siteState.services.length <= 1) return alert('At least 1 service must remain.');
+      siteState.services.splice(idx, 1);
+      saveState('Service deleted!');
+    }
+
+    function resetServiceForm() {
+      document.getElementById('adminServiceForm').reset();
+      document.getElementById('srvEditIdx').value = '-1';
+      document.getElementById('srvImageData').value = '';
+      document.getElementById('adminServiceFormTitle').textContent = 'Add New Service';
+      document.getElementById('srvSaveBtn').textContent = '+ Add Service';
+    }
+
+    // Banner Add / Delete
+    document.getElementById('adminBannerForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const file = document.getElementById('bnImageFile').files[0];
+      const pushBanner = (bgUrl) => {
+        siteState.banners.push({
+          tabNum: document.getElementById('bnTabNum').value.trim(),
+          tabLabel: document.getElementById('bnTabTitle').value.trim(),
+          kicker: document.getElementById('bnKicker').value.trim(),
+          title: document.getElementById('bnHeadline').value.trim(),
+          desc: document.getElementById('bnDesc').value.trim(),
+          bg: bgUrl || './hero_cng_station_1798689371084.jpg'
+        });
+        activeBannerIndex = siteState.banners.length - 1;
+        document.getElementById('adminBannerForm').reset();
+        saveState('Hero banner added!');
+      };
+      if (file) readImageFile(file, pushBanner);
+      else pushBanner('');
+    });
+
+    function deleteBanner(idx) {
+      if (siteState.banners.length <= 1) return alert('At least 1 hero banner must remain.');
+      siteState.banners.splice(idx, 1);
+      activeBannerIndex = 0;
+      saveState('Banner deleted!');
+    }
+
+    // Core Images & Gallery
+    function uploadCoreImage(event, key) {
+      readImageFile(event.target.files[0], (dataUrl) => {
+        siteState.images[key] = dataUrl;
+        saveState('Image updated!');
+      });
+    }
+
+    document.getElementById('adminGalleryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const file = document.getElementById('galFile').files[0];
+      if (!file) return;
+      readImageFile(file, (dataUrl) => {
+        siteState.gallery.push({
+          caption: document.getElementById('galCaption').value.trim(),
+          img: dataUrl
+        });
+        document.getElementById('adminGalleryForm').reset();
+        saveState('Photo added to gallery!');
+      });
+    });
+
+    function deleteGalleryItem(idx) {
+      siteState.gallery.splice(idx, 1);
+      saveState('Gallery photo deleted!');
+    }
+
+    // Company Info Form
+    document.getElementById('adminCompanyForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      siteState.pin = document.getElementById('cmpPin').value.trim() || '1234';
+      siteState.company = {
+        name: document.getElementById('cmpName').value.trim(),
+        regOffice: document.getElementById('cmpReg').value.trim(),
+        branchOffice: document.getElementById('cmpBranch').value.trim(),
+        phone1: document.getElementById('cmpPhone1').value.trim(),
+        phone2: document.getElementById('cmpPhone2').value.trim(),
+        email: document.getElementById('cmpEmail').value.trim()
+      };
+      saveState('Company details & PIN updated!');
+    });
+
+    // Export / Import / Reset
+    function exportSiteBackup() {
+      const blob = new Blob([JSON.stringify(siteState, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'nextro-website-backup.json';
+      a.click();
+    }
+
+    function importSiteBackup(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          siteState = JSON.parse(e.target.result);
+          saveState('Backup restored!');
+        } catch {
+          alert('Invalid JSON backup file.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetAllDefaults() {
+      localStorage.removeItem(STORAGE_KEY);
+      siteState = structuredClone(DEFAULT_STATE);
+      activeBannerIndex = 0;
+      renderAll();
+      showToast('Reset to defaults!');
+    }
+
+    // Mobile Menu & Contact Form
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+    function closeMobileMenu() { mobileDrawer.classList.remove('open'); }
+
+    document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.style.display = 'inline-block';
+      this.reset();
+      setTimeout(() => { status.style.display = 'none'; }, 5000);
+    });
+
+    renderAll();
+    checkAdminTrigger();
+  </script>
+</body>
+</html>
